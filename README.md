@@ -6,11 +6,11 @@ Replace placeholders like [your text] with your own details.
 -->
 
 ## 🚀 About Me
-- 🎓 [Your current role, major, or focus]
-- 🌱 Currently learning: [topics you're learning]
-- 🔭 Working on: [current project]
+- 🎓 Student, Computer Science, I want to focus on Cyber Security
+- 🌱 Currently learning: How to keep myself safe in this vast ocean.
+- 🔭 Working on: A portfolio website. 
 - 💬 Ask me about: C++, game dev basics, web fundamentals
-- ⚡ Fun fact: [something memorable about you]
+- ⚡ Fun fact: I start to learn something, then get overwhelmed during topic selection
 
 ## 🛠️ Tech Stack
 - **Languages:** C++, HTML, CSS, JavaScript (basic)
@@ -29,5 +29,3 @@ Replace placeholders like [your text] with your own details.
 
 ## 📫 Connect
 - GitHub: [@analog-adi](https://github.com/analog-adi)
-- LinkedIn: [add your link]
-- Email: [add your email]
