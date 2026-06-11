@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Aditya Gupta 👋
 
 <!--
-**analog-adi/analog-adi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+Profile README template for analog-adi.
+Replace placeholders like [your text] with your own details.
 -->
+
+## 🚀 About Me
+- 🎓 [Your current role, major, or focus]
+- 🌱 Currently learning: [topics you're learning]
+- 🔭 Working on: [current project]
+- 💬 Ask me about: C++, game dev basics, web fundamentals
+- ⚡ Fun fact: [something memorable about you]
+
+## 🛠️ Tech Stack
+- **Languages:** C++, HTML, CSS, JavaScript (basic)
+- **Tools:** Git, GitHub, CMake, Raylib
+- **Interests:** Game development, portfolio/web design, AI-assisted workflows
+
+## 📌 Featured Projects
+- [Aditya_Gupta-Portfolio](https://github.com/analog-adi/Aditya_Gupta-Portfolio) — personal portfolio + learning journey
+- [CS2308SPRING2026-TICTACTOE](https://github.com/analog-adi/CS2308SPRING2026-TICTACTOE) — Raylib-based TicTacToe in C++
+- [CS2308SPRINGLABS-FFP30](https://github.com/analog-adi/CS2308SPRINGLABS-FFP30) — C++ lab work and practice
+
+## 🎯 2026 Goals
+- [ ] Ship a polished public portfolio
+- [ ] Build more C++ projects with clean architecture
+- [ ] Contribute to open source
+
+## 📫 Connect
+- GitHub: [@analog-adi](https://github.com/analog-adi)
+- LinkedIn: [add your link]
+- Email: [add your email]
